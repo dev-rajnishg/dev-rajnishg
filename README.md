@@ -1,186 +1,76 @@
-# 👋 Hi, I'm Rajnish Goyal
-
-⚡ **Founder & CEO — EonForge Apex**
-🔧 Electrical Engineer + Computer Science Minor
-🚀 Builder of systems, infrastructure, and deep-tech energy solutions
-
----
-
-# ⚡ About Me
-
-I'm an **engineer, founder, and systems builder** working at the intersection of **energy, hardware, and software infrastructure**.
-
-Currently I’m building **EonForge Apex**, a deep-tech startup developing **low-temperature geothermal baseload power systems** designed to deliver **24/7 clean electricity at ~40% lower cost**.
-
-My work spans:
-
-⚡ Energy systems & geothermal technology
-🧠 Systems programming & infrastructure tools
-☁️ Cloud automation & developer tooling
-🔌 Embedded systems & IoT platforms
-
-I enjoy building **high-impact technical systems** — from **energy infrastructure** to **developer productivity tools**.
-
----
-
-# 🚀 Founder
-
+# Rajnish Goyal
+ 
+**Founder & CEO, EonForge Apex** · Polymath · Punjab, India
+ 
+I'm a polymath and deep-tech founder with an electrical engineering background. I build hardware and software, and I run [EonForge Apex](https://www.eonforge.in), where we are developing a turbine-free Nitinol heat engine to turn low-temperature geothermal heat (85 °C and below) into electricity.
+ 
+Website: [rajnishgoyal.in](https://rajnishgoyal.in) · Newsletter: [Energy, actually.](https://rajnishgoyal.substack.com)
+ 
 ## EonForge Apex
-
-⚡ **24/7 Baseload Geothermal Energy from Low-Temperature Resources**
-
-EonForge Apex is developing a **patent-pending geothermal power system** that converts **low-temperature geothermal heat (85°C+) into electricity** using a novel **Nitinol-based thermal engine + MHD generator architecture**.
-
-### Core Innovation
-
-• **Shape-Memory Alloy (Nitinol) Engine**
-• **Magnetohydrodynamic Generator** (no moving parts)
-• **Continuous Baseload Power**
-• **Zero Fuel Cost**
-• **Zero Carbon Emissions**
-
-### Impact
-
-🌍 Unlocks geothermal resources **previously unusable by conventional systems**
-
-⚡ Delivers **24/7 industrial baseload power**
-
-💰 Up to **40% lower maintenance costs**
-
-📈 Expands viable geothermal sites by **~3x**
-
-### Validation
-
-✔ Patent Application Filed – *Nitinol-MHD Geothermal System*
-✔ 2.5 years R&D with materials science experts
-✔ Government innovation program **IdeaThon Winner**
-✔ Industrial partners exploring pilot deployment
-
----
-
-# 🧠 Engineering Projects
-
-## ☁️ AWS Assistant Toolkit
-
-Python CLI tool automating **80% of routine AWS operations**.
-
-Highlights
-
-• Supports **S3, EC2, Lambda, ECS, EKS**
-• **20× faster workflows** (10-15 min → 30 sec)
-• Docker → ECR → ECS/Lambda automation
-• 50+ commands with IAM scanning and logging
-• **85% test coverage**
-
----
-
-## 📡 Device Sensor Data Logger (C++17)
-
-High-performance **IoT sensor logging system**.
-
-Features
-
-• Logs to **CSV + SQLite**
-• **50+ samples/sec at <1% CPU**
-• Threaded sensor sampling
-• Linux UART + Windows simulation
-
-Impact
-
-• **95% reduction in data corruption**
-• **20× faster analysis**
-
----
-
-## 🖥 SysNetMon
-
-Real-time **system monitoring platform** built with React + Flask.
-
-Capabilities
-
-• Monitor **50+ servers**
-• WebSocket real-time dashboard
-• Rule-based alerts
-• Cross-platform monitoring agents
-
-Impact
-
-• **70% faster troubleshooting**
-• MTTR reduced **45 min → 8 min**
-
----
-
-## 🔋 Electric Bike Conversion (EV)
-
-Converted an **oil-powered motorcycle into an electric vehicle**.
-
-• Arduino-based motor control system
-• Custom battery & power circuitry
-• Led **14-member engineering team**
-
-🏆 **Governor's Award — EV Auto Expo 2023**
-🏆 **Innovation Prize — ISIE India SEI 2023**
-
----
-
-# 🛠 Tech Stack
-
-### Languages
-
-C • C++ • Python • SQL • HTML • CSS
-
-### Systems & Hardware
-
-Embedded Systems • Arduino • Microcontrollers • IoT • Linux
-
-### Cloud & Infrastructure
-
-AWS • Docker • System Monitoring • DevOps Automation
-
-### Energy & Engineering
-
-Renewable Energy • Electric Vehicles • Power Systems
-
----
-
-# 🎓 Education
-
-**B.E. Electrical Engineering**
-Minor in **Computer Science**
-
-Chitkara University
-2022 — 2026
-
----
-
-# 🏆 Leadership
-
-**Core Management Member — DICE (Department of Interdisciplinary Courses in Engineering)**
-
-Helped organize engineering innovation programs and initiatives connecting **200+ students with industry projects and workshops.**
-
----
-
-# 🌐 Connect With Me
-
-💼 LinkedIn
-https://www.linkedin.com/in/rajnish-goyal/
-
-💻 GitHub
-https://github.com/dev-rajnishg
-
-📧 Email
-[rajnishgoyal214@gmail.com](mailto:rajnishgoyal214@gmail.com)
-
----
-
-# ⚡ Philosophy
-
-> Energy is a human right.
-> Technology should expand access, not limit it.
-
-I build systems that **scale, endure, and solve real infrastructure problems.**
-
----
-
-⭐ If you're interested in **deep-tech energy, systems engineering, or building ambitious technology**, let's connect.
+ 
+EonForge Apex Private Limited is a deep-tech energy company based in Maur, Bathinda, Punjab. Conventional geothermal plants need hot resources and turbines. We are working on an engine built around Nitinol, a shape-memory alloy, that is designed to run on heat at 85 °C and below.
+ 
+**Where it stands**
+ 
+- Pre-prototype. No net-positive output has been demonstrated yet.
+- First validation target: the Nitinol thermomechanical engine. Magnetohydrodynamic (MHD) generation is under evaluation as a later stage.
+- Patent application filed in India for the Nitinol-MHD geothermal system.
+- DPIIT-recognised startup, and winner of IdeaThon 2.0, a DST-backed innovation programme.
+ 
+**What we are aiming for** (targets, not measured results)
+ 
+- Continuous, round-the-clock electricity for industrial users
+- No turbine, and lower maintenance than turbine-based systems
+- Use of low-temperature sites that conventional geothermal plants cannot use
+ 
+More at [eonforge.in](https://www.eonforge.in).
+ 
+## Projects
+ 
+### AWS Assistant Toolkit
+ 
+Python CLI for routine AWS work across S3, EC2, Lambda, ECS and EKS. It has 50+ commands, including Docker → ECR → ECS/Lambda deployment, IAM scanning and logging, with 85% test coverage.
+ 
+### Device Sensor Data Logger
+ 
+C++17 logger for IoT sensors. Threaded sampling at 50+ samples per second under 1% CPU, writing to CSV and SQLite. Reads Linux UART and has a Windows simulation mode.
+ 
+### SysNetMon
+ 
+Real-time system monitoring with a React dashboard and a Flask backend. Cross-platform agents, WebSocket updates and rule-based alerts.
+ 
+### Electric bike conversion
+ 
+Converted a petrol motorcycle to electric with an Arduino-based motor controller and custom battery and power circuitry. Led a 14-member team.
+ 
+- Governor's Award, EV Auto Expo 2023
+- Innovation Prize, ISIE India SEI 2023
+ 
+## Tech
+ 
+| Area | Tools |
+|---|---|
+| Languages | C, C++, Python, SQL, HTML, CSS |
+| Systems and hardware | Embedded systems, Arduino, microcontrollers, IoT, Linux |
+| Cloud and infrastructure | AWS, Docker, system monitoring, DevOps automation |
+| Energy and engineering | Renewable energy, electric vehicles, power systems |
+ 
+## Education
+ 
+Electrical Engineering, minor in Computer Science
+Chitkara University, 2022–2026
+ 
+Core management member of DICE (Department of Interdisciplinary Courses in Engineering), where I helped run innovation programmes and workshops connecting 200+ students with industry projects.
+ 
+## Find me
+ 
+- Website: [rajnishgoyal.in](https://rajnishgoyal.in)
+- LinkedIn: [linkedin.com/in/rajnish-goyal](https://www.linkedin.com/in/rajnish-goyal/)
+- X: [@_rajnishgoyal](https://x.com/_rajnishgoyal)
+- Newsletter: [Energy, actually.](https://rajnishgoyal.substack.com)
+- ORCID: [0009-0001-0092-6183](https://orcid.org/0009-0001-0092-6183)
+- Crunchbase: [crunchbase.com/person/rajnish-goyal](https://www.crunchbase.com/person/rajnish-goyal)
+- Email: [rajnishgoyal214@gmail.com](mailto:rajnishgoyal214@gmail.com)
+ 
+> Energy is a human right. Technology should expand access, not limit it.
+ 
