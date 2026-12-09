@@ -70,7 +70,7 @@ Core management member of DICE (Department of Interdisciplinary Courses in Engin
 - Newsletter: [Energy, actually.](https://rajnishgoyal.substack.com)
 - ORCID: [0009-0001-0092-6183](https://orcid.org/0009-0001-0092-6183)
 - Crunchbase: [crunchbase.com/person/rajnish-goyal](https://www.crunchbase.com/person/rajnish-goyal)
-- Email: [rajnishgoyal214@gmail.com](mailto:rajnishgoyal214@gmail.com)
+- Email: [rajnish.outreach@eonforge.in](mailto:rajnish.outreach@eonforge.in)
  
 > Energy is a human right. Technology should expand access, not limit it.
  
